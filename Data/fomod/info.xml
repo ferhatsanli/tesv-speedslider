@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+	<Name>Speed Slider</Name>
+	<Author>ibexinlowlands</Author>
+	<Version>1.0.4</Version>
+	<Description>Set your running speed (SpeedMult) in game with a Wait menu style slider window. Hotkey, range, step size and language (English by default, Turkish available) are configurable in MCM. Requires SKSE64 and SkyUI. No SKSE DLL.</Description>
+	<Groups>
+		<element>Gameplay</element>
+		<element>User Interface</element>
+	</Groups>
+</fomod>

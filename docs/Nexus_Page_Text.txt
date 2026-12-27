@@ -1,0 +1,109 @@
+=====================================================================
+NEXUS UPLOAD: SPEED SLIDER (copy each part into the matching field)
+=====================================================================
+
+--- MOD NAME ---
+Speed Slider
+
+--- VERSION ---
+1.0.4
+
+--- CATEGORY ---
+Cheats and God items
+
+--- SUMMARY (short description, one paragraph) ---
+Set your running speed in game with a Wait menu style slider. Press a hotkey, drag the bar, press E. Same as "player.setav speedmult", without the console. Configurable range, step size and hotkey. English and Turkish language options. Gamepad supported. SKSE + SkyUI, no DLL, ESL flagged.
+
+--- REQUIREMENTS (add in the Requirements tab) ---
+Skyrim Script Extender (SKSE64)   https://www.nexusmods.com/skyrimspecialedition/mods/30379
+SkyUI                             https://www.nexusmods.com/skyrimspecialedition/mods/12604
+Note for SkyUI: "Needed for the Mod Configuration menu."
+
+--- AI DISCLOSURE (required on upload) ---
+Tag: AI-Generated Content
+Explanation to paste:
+The Papyrus script, the Scaleform slider window and the plugin were generated with an AI assistant (Claude by Anthropic). I designed the features, directed every change and tested the mod in game. No AI-generated images are used on this page; screenshots are from my own game.
+
+--- SUGGESTED TAGS ---
+Gameplay, Interface, Movement, MCM, Scripted, SKSE, ESL, Gamepad support, Translation (Turkish)
+
+--- PERMISSIONS (suggestion, choose your own) ---
+Upload: ask me first. Modification: ask me first. Conversion: ask me first. Asset use: ask me first.
+Source code is included in the download for reading and learning.
+
+--- MAIN FILE ---
+File name: Speed Slider
+File description: Main file. Install with Vortex or MO2.
+
+--- IMAGES ---
+Use your two in-game screenshots: the slider window and the MCM page.
+
+
+=====================================================================
+DESCRIPTION (paste into the description editor, BBCode)
+=====================================================================
+
+[center][size=6][b]Speed Slider[/b][/size]
+[i]Set your running speed with a slider, no console needed.[/i][/center]
+
+[size=4][b]What it does[/b][/size]
+Press a hotkey in game and a Wait menu style window opens. Drag the bar to the speed you want and press [b]E[/b]. Your character's running speed ([b]SpeedMult[/b]) is set right away. It does exactly what the console command [b]player.setav speedmult <value>[/b] does, without opening the console and without refreshing your speed by hand.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*]Wait menu style window with a draggable bar
+[*]Keyboard: [b]A / D[/b] or [b]Left / Right[/b] arrows move the bar step by step
+[*][b]E[/b] apply, [b]R[/b] reset to 100, [b]Tab[/b] cancel; the hints at the bottom can also be clicked
+[*]Gamepad: Left / Right adjust, [b]A[/b] apply, [b]X[/b] reset, [b]B[/b] cancel
+[*]MCM settings: hotkey (default [b]X[/b]), minimum and maximum speed (default 100 to 500), step type ([b]percent[/b] of the range or fixed [b]unit[/b]) and step value (default 50)
+[*]Two languages: [b]English[/b] (default) and [b]Turkish[/b], switched in the MCM and applied instantly
+[*]Speed is applied immediately (movement speed refresh is handled for you)
+[*]Number inputs use sliders, so invalid values cannot be typed
+[*]ESL flagged plugin, safe to add mid playthrough
+[/list]
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/30379]SKSE64[/url]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/12604]SkyUI[/url] (for the MCM)
+[/list]
+[b]No SKSE DLL[/b] is included, so the mod does not depend on a specific game or Address Library version. Tested on game version 1.7.104.
+
+[size=4][b]Installation[/b][/size]
+Install with Vortex or Mod Organizer 2. Load order does not matter.
+Settings: [b]Esc > System > Mod Configuration > Speed Slider[/b]. On a running save the menu can take a minute to appear.
+
+[size=4][b]Uninstallation[/b][/size]
+Click [b]Reset speed (100)[/b] in the MCM first. Your speed is stored in your save, so without a reset your character keeps the last value you set.
+
+[size=4][b]Compatibility[/b][/size]
+[list]
+[*]Works with any mod. It only changes the player's base SpeedMult.
+[*]Other mods or effects that change SpeedMult still add on top of the value you set.
+[*]Tab is also Skyrim's menu key. In rare cases the game's own menu may open after you cancel with Tab.
+[/list]
+
+[size=4][b]Source[/b][/size]
+The Papyrus script and the ActionScript source of the window are included in the [b]Source[/b] folder.
+
+[size=4][b]Credits[/b][/size]
+[list]
+[*]SKSE team, for the custom menu and UI functions
+[*]schlangster and the SkyUI team, for the MCM API
+[*]Caprica (Papyrus compiler, MIT) and JPEXS Free Flash Decompiler, used as build tools
+[/list]
+
+[size=4][b]AI disclosure[/b][/size]
+The script, the slider window and the plugin were generated with an AI assistant (Claude by Anthropic). I designed the features, directed the changes and tested everything in game. Screenshots are from my own game.
+
+[size=4][b]Changelog[/b][/size]
+[b]1.0.4[/b]: New defaults: hotkey X, step 50 units.
+[b]1.0.3[/b]: The window only opens while moving around freely (not in menus, dialogue or at crafting stations).
+[b]1.0.2[/b]: Default language is now English (Turkish still available).
+[b]1.0.1[/b]: A / Left arrow / gamepad Left now decrease the value.
+[b]1.0.0[/b]: First release.
+
+[line]
+
+[size=4][b]Turkce[/b][/size]
+Oyunda bir tusa basinca bekleme penceresine benzeyen bir pencere acilir. Bari surukleyip [b]E[/b]'ye basarak kosma hizini ([b]SpeedMult[/b]) ayarlarsin. Konsoldaki [b]player.setav speedmult[/b] komutuyla ayni isi konsolu acmadan yapar. Mod Ingilizce (varsayilan) ve Turkce dil secenegine sahiptir; dil, tuslar, aralik ve adim MCM'den ayarlanir. Gereksinimler: SKSE64 ve SkyUI. DLL yok, ESL isaretli.

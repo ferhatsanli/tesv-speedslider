@@ -1,0 +1,2 @@
+{"author":"ibexinlowlands","description":"Speed Slider: set running speed (SpeedMult) with a slider window.","esl":true,
+ "quests":[{"editor_id":"SpeedSliderQuest","name":"Speed Slider","script":"SpeedSliderConfig","player_alias_scripts":["SKI_PlayerLoadGameAlias"]}]}
